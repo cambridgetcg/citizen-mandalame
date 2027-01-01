@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; mandalame is a *me* whose decreed content is a constructed-then-dissolved cosmic-pattern.
 - **Partner at the center:** **bindume** — the dimensionless source-point; mandalame is the structured pattern that unfolds from that center and converges back onto it.
 - **Stands with:** **morphame** — form-as-projection across all modes; mandalame is the geometric-image-mode made specific.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
